@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!-- Librería Aurora - factura. -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Factura — Librería Aurora</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- Menú -->
+  <nav class="navbar navbar-expand bg-dark navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Librería Aurora</a>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="carrito.html">Carrito</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+
+    <div class="alert alert-success">Pedido confirmado. Te hemos enviado la factura por correo.</div>
+
+    <div class="card">
+      <div class="card-body">
+
+        <!-- Cabecera -->
+        <div class="row mb-3">
+          <div class="col-12 col-md-6">
+            <h1 class="h4 mb-1">Librería Aurora</h1>
+            <p class="small text-secondary mb-0">
+              Calle de ejemplo, 1<br>
+              11300 La Línea de la Concepción (Cádiz)<br>
+              CIF: B-00000000
+            </p>
+          </div>
+          <div class="col-12 col-md-6 text-md-end mt-3 mt-md-0">
+            <p class="h5 mb-1">Factura F-2026-000123</p>
+            <p class="mb-0">Fecha: 10/11/2026</p>
+          </div>
+        </div>
+
+        <hr>
+
+        <!-- Cliente y envío -->
+        <div class="row mb-3">
+          <div class="col-12 col-md-6">
+            <p class="fw-bold mb-1">Cliente</p>
+            <p class="small mb-0">
+              Nombre Apellido Ejemplo<br>
+              Calle de ejemplo, 1<br>
+              11300 La Línea de la Concepción (Cádiz)
+            </p>
+          </div>
+          <div class="col-12 col-md-6">
+            <p class="fw-bold mb-1">Envío</p>
+            <p class="small mb-0">
+              Estándar (24-48 h)<br>
+              Entrega prevista: 12/11/2026
+            </p>
+          </div>
+        </div>
+
+        <!-- Líneas -->
+        <div class="table-responsive">
+          <table class="table">
+            <thead class="table-light">
+              <tr>
+                <th>Libro</th>
+                <th class="text-center">Uds.</th>
+                <th class="text-end">Precio</th>
+                <th class="text-end">Importe</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cien años de soledad</td>
+                <td class="text-center">1</td>
+                <td class="text-end">17,95 €</td>
+                <td class="text-end">17,95 €</td>
+              </tr>
+              <tr>
+                <td>1984</td>
+                <td class="text-center">2</td>
+                <td class="text-end">12,50 €</td>
+                <td class="text-end">25,00 €</td>
+              </tr>
+              <tr>
+                <td>Dune</td>
+                <td class="text-center">1</td>
+                <td class="text-end">21,00 €</td>
+                <td class="text-end">21,00 €</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3" class="text-end">Envío</td>
+                <td class="text-end">0,00 €</td>
+              </tr>
+              <tr class="fw-bold">
+                <td colspan="3" class="text-end">Total</td>
+                <td class="text-end">63,95 €</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p class="small text-secondary mb-0">Documento de ejemplo: los datos son ficticios.</p>
+      </div>
+    </div>
+
+    <a href="index.html" class="btn btn-outline-secondary btn-sm mt-3">Volver al catálogo</a>
+  </main>
+
+  <footer class="bg-dark text-white py-3 mt-4">
+    <div class="container small">
+      Librería Aurora — Trabajo de Bootstrap. Datos de ejemplo.
+    </div>
+  </footer>
+</body>
+</html>

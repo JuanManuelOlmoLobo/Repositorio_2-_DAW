@@ -1,0 +1,121 @@
+			aside {
+					width: 30%;
+					padding-left: 15px; 
+					margin-left: 15px; 
+					float: right; 
+					font-style: italic;
+					background-color: lightgray;
+					display: inline-block;
+					vertical-align: top; 
+					border: 1px dotted blue;
+					word-wrap: break-word; 
+					position: sticky;
+					top: 0;
+					}
+			footer {
+					text-align: center;
+					padding: 3px;
+					background-color: DarkSalmon;
+					color: white;
+					}
+			nav {
+					padding: 1rem; 
+					background-color: grey;
+					border: 3px solid red;
+					position: sticky;
+				}
+
+			article > p { color: red; }
+			.clase1 { color: pink;}	
+
+			header + p { color: blue; } 
+			* { font-style: italic; }
+
+            aside > p{
+                color:green;
+            }
+
+            header > h3{
+                color:purple;
+            }
+
+            header + p{
+                color: yellow;
+            }
+
+            article #p {
+                color:orange;
+            }
+
+            section > article > p{
+                color:yellowgreen;
+            }
+
+            article h3{
+                color:brown;
+            }
+
+            * { color: grey; font-size: 32px}
+            p { color: green; font-size: 24px}
+            .blend { color: red; font-size: 0.5em }
+            #cent { color: blue; font-size: 3em}
+            div p { color: black; font-size: 1in}
+            div, p { color: orange; font-size: 16mm}
+            div > p { color: white; background: #333; }
+            div + p { color: black; }
+            p.blend { color: purple; font-size: 16pt}
+			body{
+				font-size: clamp(5px,7vw,15px);
+			}
+			img {
+  				height: 100vh; /* La altura del elemento será el 50% del alto del viewport */
+ 				width: 100vw; /* El ancho del elemento será el 75% del ancho del viewport */
+			}
+			.contenedor {
+				position: sticky;
+  				margin-top: 10vh; /* Margen superior del 10% del alto del viewport */
+  				margin-right: 5vw; /* Margen derecho del 5% del ancho del viewport */
+			}
+
+			*{
+  				margin: 0;
+  				padding: 0;
+			}
+			.container {
+  				height: 20vh; 
+  				background-color: #ff0000;
+			}
+			h1, p{  
+  				text-align: center;
+  				line-height: 15vh;
+			}
+			html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* Asegura que el cuerpo y el html ocupen todo el alto del viewport */
+}
+
+
+.centrado {
+  position: absolute; /* Establece una posición absoluta */
+  top: 50%; /* Sitúa el elemento en el 50% de la altura del contenedor */
+  left: 50%; /* Sitúa el elemento en el 50% del ancho del contenedor */
+  transform: translate(-50%, -50%); /* Mueve el elemento hacia arriba y hacia la izquierda en un 50% de su propio tamaño */
+  text-align: center; /* Alineación del texto */
+}
+
+.fa-star {
+  font-size: 48px; /* Tamaño del icono */
+  color: gold; /* Color del icono (cambia según tus preferencias) */
+}
+main {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
